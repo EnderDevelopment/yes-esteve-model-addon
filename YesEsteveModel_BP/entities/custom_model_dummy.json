@@ -1,0 +1,33 @@
+{
+  "format_version": "1.16.0",
+  "minecraft:entity": {
+    "description": {
+      "identifier": "yesteve:custom_model_dummy",
+      "is_spawnable": true,
+      "is_summonable": true,
+      "is_experimental": false
+    },
+    "components": {
+      "minecraft:type_family": { "family": ["yem_dummy", "inanimate"] },
+      "minecraft:health": { "value": 20, "max": 20 },
+      "minecraft:collision_box": { "width": 0.6, "height": 1.8 },
+      "minecraft:movement": { "value": 0 },
+      "minecraft:navigation.walk": { "can_walk": false },
+      "minecraft:physics": {},
+      "minecraft:pushable": { "is_pushable": false, "is_pushable_by_piston": true },
+      "minecraft:nameable": { "always_show": true },
+      "minecraft:damage_sensor": {
+        "triggers": [
+          {
+            "cause": "all",
+            "deals_damage": "no",
+            "on_damage": {
+              "filters": { "test": "has_tag", "value": "yem_dummy" }
+            }
+          }
+        ]
+      },
+      "minecraft:behavior.float": { "priority": 0 }
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "yesteve:custom_model_dummy",
+      "materials": { "default": "entity_alphatest" },
+      "textures": {
+        "default": "textures/entity/yem/dummy"
+      },
+      "geometry": {
+        "default": "geometry.yem_player_dummy"
+      },
+      "render_controllers": ["controller.render.yem_dummy"],
+      "spawn_egg": {
+        "base_color": "#3a3a3a",
+        "overlay_color": "#e0e0e0"
+      }
+    }
+  }
+}
